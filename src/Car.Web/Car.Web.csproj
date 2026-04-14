@@ -8,6 +8,12 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.13" />
+    <PackageReference Include="MediatR" Version="14.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Car.Application\Car.Application.csproj" />
+    <ProjectReference Include="..\Car.Infrastructure\Car.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
