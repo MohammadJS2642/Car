@@ -1,4 +1,4 @@
-﻿using Car.Application.ProductApp.AddProduct;
+﻿using Car.Application.Products.AddProduct;
 using MediatR;
 
 namespace Car.Web.Endpoints.Products;

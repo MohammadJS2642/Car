@@ -2,6 +2,6 @@
 using MediatR;
 using System.Net;
 
-namespace Car.Application.ProductApp.GetProducts;
+namespace Car.Application.Products.GetProducts;
 
 public record GetProductsQuery() : IRequest<IEnumerable<Product?>?>;

@@ -1,4 +1,4 @@
-﻿using Car.Application.ProductApp.AddProduct;
+﻿using Car.Application.Products.AddProduct;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Car.Application;

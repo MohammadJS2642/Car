@@ -2,7 +2,7 @@
 using Car.Domain.Interfaces;
 using MediatR;
 
-namespace Car.Application.ProductApp.AddProduct;
+namespace Car.Application.Products.AddProduct;
 
 public class AddProductCommandHandler(IProductRepository productRepository) : IRequestHandler<AddProductCommand, Guid>
 {

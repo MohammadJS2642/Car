@@ -1,5 +1,5 @@
 ﻿using MediatR;
 
-namespace Car.Application.ProductApp.AddProduct;
+namespace Car.Application.Products.AddProduct;
 
 public record AddProductCommand(string Name, string? Description, decimal Price) : IRequest<Guid>;
