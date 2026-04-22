@@ -1,5 +1,8 @@
 using Car.Application;
 using Car.Infrastructure;
+using Car.Infrastructure.Data;
+using Car.Web.Endpoints.Products;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +13,11 @@ builder.Services.AddOpenApi();
 builder.Services.AddApplication();
 builder.Services.AddInfrastructure();
 
+builder.Services.AddDbContext<CarDbContext>(option =>
+{
+    option.UseSqlServer(builder.Configuration.GetConnectionString("default"));
+});
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -17,6 +25,8 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
+
+app.MapProductEndpoints();
 
 app.UseHttpsRedirection();
 
@@ -38,6 +48,7 @@ app.MapGet("/weatherforecast", () =>
     return forecast;
 })
 .WithName("GetWeatherForecast");
+
 
 app.Run();
 

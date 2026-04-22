@@ -1,6 +1,44 @@
-@Car.Web_HostAddress = http://localhost:5174
+@Car.Web_HostAddress = https://localhost:7094
 
-GET {{Car.Web_HostAddress}}/weatherforecast/
+GET {{Car.Web_HostAddress}}/weatherforecast
 Accept: application/json
+
+###
+
+POST {{Car.Web_HostAddress}}/api/product
+Accept: application/json
+Content-Type: application/json
+
+{
+  "Name":"laptop",
+  "Price":200
+}
+###
+
+GET {{Car.Web_HostAddress}}/api/product
+Accept: application/json
+Content-Type: application/json
+
+###
+
+POST {{Car.Web_HostAddress}}/api/product/add
+Content-Type: application/json
+
+{
+  "Name":"laptop",
+  "Description":""
+  "Price":200
+}
+
+###
+
+POST {{Car.Web_HostAddress}}/api/product/add
+Content-Type: application/json
+
+{
+  "Name":"laptop",
+  "Description":""
+  "Price":200
+}
 
 ###
