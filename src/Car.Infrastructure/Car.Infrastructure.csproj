@@ -17,6 +17,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
+		<ProjectReference Include="..\Car.Application\Car.Application.csproj" />
 		<ProjectReference Include="..\Car.Domain\Car.Domain.csproj" />
 	</ItemGroup>
 

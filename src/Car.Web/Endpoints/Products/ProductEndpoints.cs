@@ -1,4 +1,4 @@
-﻿using Car.Application.Products.AddProduct;
+﻿using Car.Application.features.Products.AddProduct;
 using MediatR;
 using Microsoft.AspNetCore.Http.HttpResults;
 
